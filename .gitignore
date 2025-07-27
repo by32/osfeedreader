@@ -1,0 +1,13 @@
+# Terraform
+terraform/.terraform/
+terraform/terraform.tfstate*
+terraform/terraform.tfvars*
+terraform/*.plan
+terraform/*.backup
+
+# OCI CLI
+.oci/
+
+# OS
+.DS_Store
+*.log

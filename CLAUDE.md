@@ -25,7 +25,22 @@ The deployment uses a containerized architecture with:
 
 Since this is an infrastructure project, common operations involve:
 
-### Docker Management
+### Infrastructure Deployment (Terraform)
+```bash
+cd terraform
+terraform init                # Initialize Terraform
+terraform plan                # Preview changes
+terraform apply               # Deploy infrastructure
+terraform destroy             # Remove all resources
+
+# Capacity checker scripts (for A1 availability issues)
+./terraform-capacity-checker.sh    # Check capacity then deploy
+./smart-deploy-fixed.sh           # Continuous deployment attempts
+```
+
+Terraform files: `/terraform/` directory with `main.tf`, `variables.tf`, `outputs.tf`
+
+### Docker Management (After VM is deployed)
 ```bash
 cd /opt/freshrss
 docker compose up -d          # Start services
